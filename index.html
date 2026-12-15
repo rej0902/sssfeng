@@ -211,7 +211,7 @@
                     <span class="pstep-num" aria-hidden="true">01</span>
                     <h3><span class="visually-hidden">1단계 </span>정량 공급</h3>
                     <p>원료 고추를 일정한 양으로 라인에 넣습니다.</p>
-                    <p class="pstep-machines"><button type="button" data-product="feeding">피딩콘베이어</button><button type="button" data-product="feeding-mini">소형 피딩콘베이어</button></p>
+                    <p class="pstep-machines"><button type="button" data-product="feeding">피딩콘베이어</button></p>
                   </div>
                 </article>
               </li>
@@ -223,7 +223,7 @@
                     <span class="pstep-num" aria-hidden="true">02</span>
                     <h3><span class="visually-hidden">2단계 </span>건식 세척·이물질 선별</h3>
                     <p>물을 쓰지 않고 공기로 먼지를 털어 내며 이물질을 골라냅니다.</p>
-                    <p class="pstep-machines"><button type="button" data-product="air-wash">공기세척 선별이송기</button></p>
+                    <p class="pstep-machines"><button type="button" data-product="air-wash">공기세척 선별이송</button></p>
                   </div>
                 </article>
               </li>
@@ -235,7 +235,7 @@
                     <span class="pstep-num" aria-hidden="true">03</span>
                     <h3><span class="visually-hidden">3단계 </span>이송</h3>
                     <p>스크류 컨베이어가 원료를 다음 공정으로 옮깁니다.</p>
-                    <p class="pstep-machines"><button type="button" data-product="t-screw">이송 T스크류</button><button type="button" data-product="return-screw">리턴스크류</button></p>
+                    <p class="pstep-machines"><button type="button" data-product="t-screw">이송T스크류</button><button type="button" data-product="return-screw">리턴스크류</button></p>
                   </div>
                 </article>
               </li>
@@ -274,7 +274,7 @@
                     <span class="pstep-num" aria-hidden="true">06</span>
                     <h3><span class="visually-hidden">6단계 </span>연속식 롤밀 분쇄</h3>
                     <p>롤밀 여러 대를 이어 원하는 굵기까지 차례로 분쇄하고, 뭉친 가루를 풀어 줍니다.</p>
-                    <p class="pstep-machines"><button type="button" data-product="rollmill">새로나 롤밀</button><button type="button" data-product="loosener">새로나 풀림기</button><button type="button" data-product="count-rollmill">카운트롤밀</button></p>
+                    <p class="pstep-machines"><button type="button" data-product="rollmill">새로나롤밀</button><button type="button" data-product="loosener">새로나풀림기</button></p>
                   </div>
                 </article>
               </li>
@@ -377,119 +377,79 @@
     <section class="section products" id="products" aria-labelledby="productsTitle">
       <div class="container">
         <header class="section-head is-split">
-          <h2 class="title" id="productsTitle">라인을 이루는 기계 24종</h2>
+          <h2 class="title" id="productsTitle">라인을 이루는 기계 23종</h2>
           <p class="desc">삼성FENG이 설계·제작하거나 라인에 맞춰 공급하는 기계입니다. 카드를 누르면 큰 사진과 현장 사진을 볼 수 있습니다.</p>
         </header>
 
         <div class="chips" role="group" aria-label="공정별로 보기">
-          <button class="chip" type="button" data-filter="all" aria-pressed="true">전체 <b>24</b></button>
-          <button class="chip" type="button" data-filter="supply" aria-pressed="false">공급·선별 <b>4</b></button>
-          <button class="chip" type="button" data-filter="crush" aria-pressed="false">분쇄 <b>5</b></button>
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">전체 <b>23</b></button>
+          <button class="chip" type="button" data-filter="supply" aria-pressed="false">공급·선별 <b>3</b></button>
+          <button class="chip" type="button" data-filter="crush" aria-pressed="false">분쇄 <b>4</b></button>
           <button class="chip" type="button" data-filter="move" aria-pressed="false">이송·저장·혼합 <b>7</b></button>
           <button class="chip" type="button" data-filter="finish" aria-pressed="false">선별·건조·살균 <b>4</b></button>
-          <button class="chip" type="button" data-filter="pack" aria-pressed="false">포장·검사 <b>3</b></button>
+          <button class="chip" type="button" data-filter="pack" aria-pressed="false">포장·검사 <b>4</b></button>
           <button class="chip" type="button" data-filter="control" aria-pressed="false">제어 <b>1</b></button>
         </div>
         <p class="visually-hidden" id="productCount" aria-live="polite"></p>
 
         <ul class="product-grid" id="productGrid">
-          <!-- 공급·선별 -->
+          <!-- 순서와 이름은 「삼성FENG 기계별사진」 PPT를 따릅니다 -->
           <li class="product" data-cat="supply">
-            <div class="product-media is-cut"><img src="assets/img/products/feeding-900.webp" width="900" height="520" alt="" loading="lazy" decoding="async"></div>
+            <div class="product-media is-photo"><img src="assets/img/products/feeding-card.webp" width="813" height="610" alt="" loading="lazy" decoding="async"></div>
             <div class="product-body">
               <p class="product-tag">공급·선별<span>공정 01</span></p>
-              <h3 class="product-name"><button type="button" data-product="feeding" data-field="4" data-step="01 정량 공급">피딩콘베이어</button></h3>
+              <h3 class="product-name"><button type="button" data-product="feeding" data-field="4" data-photo data-step="01 정량 공급">피딩콘베이어</button></h3>
               <p class="product-desc">원료 고추를 일정한 양으로 라인에 공급합니다.</p>
               <span class="product-more" aria-hidden="true">사진 보기</span>
             </div>
           </li>
           <li class="product" data-cat="supply">
-            <div class="product-media is-photo"><img src="assets/img/products/feeding-mini-card.webp" width="900" height="675" alt="" loading="lazy" decoding="async"></div>
-            <div class="product-body">
-              <p class="product-tag">공급·선별<span>공정 01</span></p>
-              <h3 class="product-name"><button type="button" data-product="feeding-mini" data-field="1" data-photo data-step="01 정량 공급">소형 피딩콘베이어</button></h3>
-              <p class="product-desc">작은 작업장에 맞춘 소형 원료 공급 컨베이어입니다.</p>
-              <span class="product-more" aria-hidden="true">사진 보기</span>
-            </div>
-          </li>
-          <li class="product" data-cat="supply">
-            <div class="product-media is-cut"><img src="assets/img/products/air-wash-900.webp" width="900" height="493" alt="" loading="lazy" decoding="async"></div>
+            <div class="product-media is-photo"><img src="assets/img/products/air-wash-card.webp" width="800" height="600" alt="" loading="lazy" decoding="async"></div>
             <div class="product-body">
               <p class="product-tag">공급·선별<span>공정 02</span></p>
-              <h3 class="product-name"><button type="button" data-product="air-wash" data-field="4" data-step="02 건식 세척·이물질 선별">공기세척 선별이송기</button></h3>
+              <h3 class="product-name"><button type="button" data-product="air-wash" data-field="4" data-photo data-step="02 건식 세척·이물질 선별">공기세척 선별이송</button></h3>
               <p class="product-desc">공기로 먼지를 털어 내고 이물질을 골라내며 원료를 옮깁니다.</p>
               <span class="product-more" aria-hidden="true">사진 보기</span>
             </div>
           </li>
-          <li class="product" data-cat="supply">
-            <div class="product-media is-photo"><img src="assets/img/products/samsung-sorter-card.webp" width="900" height="675" alt="" loading="lazy" decoding="async"></div>
-            <div class="product-body">
-              <p class="product-tag">공급·선별</p>
-              <h3 class="product-name"><button type="button" data-product="samsung-sorter" data-field="3" data-photo>삼성형 선별기</button></h3>
-              <p class="product-desc">삼성FENG이 자체 설계한 구조의 선별기입니다.</p>
-              <span class="product-more" aria-hidden="true">사진 보기</span>
-            </div>
-          </li>
-
-          <!-- 분쇄 -->
           <li class="product" data-cat="crush">
-            <div class="product-media is-cut"><img src="assets/img/products/seed-separator-900.webp" width="900" height="521" alt="" loading="lazy" decoding="async"></div>
+            <div class="product-media is-photo"><img src="assets/img/products/seed-separator-card.webp" width="532" height="399" alt="" loading="lazy" decoding="async"></div>
             <div class="product-body">
               <p class="product-tag">분쇄<span>공정 04</span></p>
-              <h3 class="product-name"><button type="button" data-product="seed-separator" data-field="4" data-step="04 씨 분리·초벌 분쇄">씨분리기</button></h3>
+              <h3 class="product-name"><button type="button" data-product="seed-separator" data-field="4" data-photo data-step="04 씨 분리·초벌 분쇄">씨분리기</button></h3>
               <p class="product-desc">고추를 초벌로 분쇄하면서 씨를 분리합니다.</p>
               <span class="product-more" aria-hidden="true">사진 보기</span>
             </div>
           </li>
-          <li class="product" data-cat="crush">
-            <div class="product-media is-photo"><img src="assets/img/products/seed-grinder-card.webp" width="900" height="675" alt="" loading="lazy" decoding="async"></div>
+          <li class="product" data-cat="move">
+            <div class="product-media is-photo"><img src="assets/img/products/mixer-card.webp" width="691" height="518" alt="" loading="lazy" decoding="async"></div>
             <div class="product-body">
-              <p class="product-tag">분쇄</p>
-              <h3 class="product-name"><button type="button" data-product="seed-grinder" data-field="2" data-photo>단독 씨분쇄기</button></h3>
-              <p class="product-desc">고추씨만 따로 분쇄하는 기계입니다.</p>
+              <p class="product-tag">이송·저장·혼합</p>
+              <h3 class="product-name"><button type="button" data-product="mixer" data-field="4" data-photo>혼합기</button></h3>
+              <p class="product-desc">고춧가루를 고르게 섞어 줍니다.</p>
               <span class="product-more" aria-hidden="true">사진 보기</span>
             </div>
           </li>
           <li class="product" data-cat="crush">
-            <div class="product-media is-cut"><img src="assets/img/products/rollmill-900.webp" width="739" height="900" alt="" loading="lazy" decoding="async"></div>
+            <div class="product-media is-photo"><img src="assets/img/products/rollmill-card.webp" width="414" height="310" alt="" loading="lazy" decoding="async"></div>
             <div class="product-body">
               <p class="product-tag">분쇄<span>공정 06</span></p>
-              <h3 class="product-name"><button type="button" data-product="rollmill" data-field="4" data-step="06 연속식 롤밀 분쇄">새로나 롤밀</button></h3>
+              <h3 class="product-name"><button type="button" data-product="rollmill" data-field="4" data-photo data-step="06 연속식 롤밀 분쇄">새로나롤밀</button></h3>
               <p class="product-desc">롤러로 고춧가루를 원하는 굵기까지 분쇄합니다. 여러 대를 이어 연속 라인을 만듭니다.</p>
               <span class="product-more" aria-hidden="true">사진 보기</span>
             </div>
           </li>
           <li class="product" data-cat="crush">
-            <div class="product-media is-photo"><img src="assets/img/products/count-rollmill-card.webp" width="900" height="675" alt="" loading="lazy" decoding="async"></div>
+            <div class="product-media is-photo"><img src="assets/img/products/loosener-card.webp" width="457" height="343" alt="" loading="lazy" decoding="async"></div>
             <div class="product-body">
               <p class="product-tag">분쇄<span>공정 06</span></p>
-              <h3 class="product-name"><button type="button" data-product="count-rollmill" data-field="2" data-photo data-step="06 연속식 롤밀 분쇄">카운트롤밀</button></h3>
-              <p class="product-desc">고춧가루 분쇄용 롤밀입니다.</p>
-              <span class="product-more" aria-hidden="true">사진 보기</span>
-            </div>
-          </li>
-          <li class="product" data-cat="crush">
-            <div class="product-media is-cut"><img src="assets/img/products/loosener-900.webp" width="697" height="900" alt="" loading="lazy" decoding="async"></div>
-            <div class="product-body">
-              <p class="product-tag">분쇄<span>공정 06</span></p>
-              <h3 class="product-name"><button type="button" data-product="loosener" data-field="4" data-step="06 연속식 롤밀 분쇄">새로나 풀림기</button></h3>
+              <h3 class="product-name"><button type="button" data-product="loosener" data-field="4" data-photo data-step="06 연속식 롤밀 분쇄">새로나풀림기</button></h3>
               <p class="product-desc">분쇄하며 뭉친 가루를 고르게 풀어 줍니다.</p>
               <span class="product-more" aria-hidden="true">사진 보기</span>
             </div>
           </li>
-
-          <!-- 이송·저장·혼합 -->
           <li class="product" data-cat="move">
-            <div class="product-media is-cut"><img src="assets/img/products/t-screw-900.webp" width="900" height="585" alt="" loading="lazy" decoding="async"></div>
-            <div class="product-body">
-              <p class="product-tag">이송·저장·혼합<span>공정 03</span></p>
-              <h3 class="product-name"><button type="button" data-product="t-screw" data-field="3" data-step="03 이송">이송 T스크류</button></h3>
-              <p class="product-desc">스크류로 원료와 가루를 다음 공정까지 옮깁니다.</p>
-              <span class="product-more" aria-hidden="true">사진 보기</span>
-            </div>
-          </li>
-          <li class="product" data-cat="move">
-            <div class="product-media is-photo"><img src="assets/img/products/return-screw-card.webp" width="900" height="675" alt="" loading="lazy" decoding="async"></div>
+            <div class="product-media is-photo"><img src="assets/img/products/return-screw-card.webp" width="651" height="488" alt="" loading="lazy" decoding="async"></div>
             <div class="product-body">
               <p class="product-tag">이송·저장·혼합<span>공정 03</span></p>
               <h3 class="product-name"><button type="button" data-product="return-screw" data-field="3" data-photo data-step="03 이송">리턴스크류</button></h3>
@@ -498,29 +458,110 @@
             </div>
           </li>
           <li class="product" data-cat="move">
-            <div class="product-media is-photo"><img src="assets/img/products/return-air-card.webp" width="900" height="675" alt="" loading="lazy" decoding="async"></div>
+            <div class="product-media is-photo"><img src="assets/img/products/t-screw-card.webp" width="813" height="610" alt="" loading="lazy" decoding="async"></div>
             <div class="product-body">
               <p class="product-tag">이송·저장·혼합<span>공정 03</span></p>
-              <h3 class="product-name"><button type="button" data-product="return-air" data-field="2" data-photo data-step="03 이송">리턴 AIR 이송·양분스크류</button></h3>
-              <p class="product-desc">공기로 원료를 되돌려 보내고, 스크류로 두 방향에 나눠 보냅니다.</p>
+              <h3 class="product-name"><button type="button" data-product="t-screw" data-field="4" data-photo data-step="03 이송">이송T스크류</button></h3>
+              <p class="product-desc">스크류로 원료와 가루를 다음 공정까지 옮깁니다.</p>
               <span class="product-more" aria-hidden="true">사진 보기</span>
             </div>
           </li>
-          <li class="product" data-cat="move">
-            <div class="product-media is-cut"><img src="assets/img/products/mixer-900.webp" width="900" height="611" alt="" loading="lazy" decoding="async"></div>
+          <li class="product" data-cat="finish">
+            <div class="product-media is-photo"><img src="assets/img/products/round-sifter-card.webp" width="900" height="675" alt="" loading="lazy" decoding="async"></div>
             <div class="product-body">
-              <p class="product-tag">이송·저장·혼합</p>
-              <h3 class="product-name"><button type="button" data-product="mixer" data-field="4">혼합기</button></h3>
-              <p class="product-desc">고춧가루를 고르게 섞어 줍니다.</p>
+              <p class="product-tag">선별·건조·살균<span>공정 07</span></p>
+              <h3 class="product-name"><button type="button" data-product="round-sifter" data-field="1" data-photo data-step="07 입도 선별·가루 건조">원형정선기</button></h3>
+              <p class="product-desc">원형 체로 고춧가루를 굵기별로 고릅니다.</p>
+              <span class="product-more" aria-hidden="true">사진 보기</span>
+            </div>
+          </li>
+          <li class="product" data-cat="finish">
+            <div class="product-media is-photo"><img src="assets/img/products/dryer-card.webp" width="681" height="511" alt="" loading="lazy" decoding="async"></div>
+            <div class="product-body">
+              <p class="product-tag">선별·건조·살균<span>공정 07</span></p>
+              <h3 class="product-name"><button type="button" data-product="dryer" data-field="4" data-photo data-step="07 입도 선별·가루 건조">가루건조기</button></h3>
+              <p class="product-desc">회전 드럼에서 고춧가루의 수분을 낮춥니다.</p>
+              <span class="product-more" aria-hidden="true">사진 보기</span>
+            </div>
+          </li>
+          <li class="product" data-cat="finish">
+            <div class="product-media is-photo"><img src="assets/img/products/iron-remover-card.webp" width="401" height="301" alt="" loading="lazy" decoding="async"></div>
+            <div class="product-body">
+              <p class="product-tag">선별·건조·살균<span>공정 08</span></p>
+              <h3 class="product-name"><button type="button" data-product="iron-remover" data-field="4" data-photo data-step="08 쇳가루 제거">쇳가루제거기</button></h3>
+              <p class="product-desc">분쇄 중 섞일 수 있는 쇳가루를 걸러 냅니다.</p>
+              <span class="product-more" aria-hidden="true">사진 보기</span>
+            </div>
+          </li>
+          <li class="product" data-cat="finish">
+            <div class="product-media is-photo"><img src="assets/img/products/uv-card.webp" width="788" height="591" alt="" loading="lazy" decoding="async"></div>
+            <div class="product-body">
+              <p class="product-tag">선별·건조·살균<span>공정 09</span></p>
+              <h3 class="product-name"><button type="button" data-product="uv" data-field="4" data-photo data-step="09 UV 살균">UV살균기</button></h3>
+              <p class="product-desc">자외선으로 고춧가루를 살균합니다.</p>
               <span class="product-more" aria-hidden="true">사진 보기</span>
             </div>
           </li>
           <li class="product" data-cat="move">
-            <div class="product-media is-cut"><img src="assets/img/products/storage-tank-900.webp" width="900" height="598" alt="" loading="lazy" decoding="async"></div>
+            <div class="product-media is-photo"><img src="assets/img/products/storage-tank-card.webp" width="800" height="600" alt="" loading="lazy" decoding="async"></div>
             <div class="product-body">
               <p class="product-tag">이송·저장·혼합<span>공정 05</span></p>
-              <h3 class="product-name"><button type="button" data-product="storage-tank" data-field="4" data-step="05 저장">저장탱크</button></h3>
+              <h3 class="product-name"><button type="button" data-product="storage-tank" data-field="4" data-photo data-step="05 저장">저장탱크</button></h3>
               <p class="product-desc">공정 사이에서 원료와 가루를 보관합니다.</p>
+              <span class="product-more" aria-hidden="true">사진 보기</span>
+            </div>
+          </li>
+          <li class="product" data-cat="pack">
+            <div class="product-media is-photo"><img src="assets/img/products/weigher-card.webp" width="455" height="341" alt="" loading="lazy" decoding="async"></div>
+            <div class="product-body">
+              <p class="product-tag">포장·검사<span>공정 10</span></p>
+              <h3 class="product-name"><button type="button" data-product="weigher" data-field="4" data-photo data-step="10 계량·실링(소포장)">계량기</button></h3>
+              <p class="product-desc">정해진 무게만큼 담아 냅니다.</p>
+              <span class="product-more" aria-hidden="true">사진 보기</span>
+            </div>
+          </li>
+          <li class="product" data-cat="pack">
+            <div class="product-media is-photo"><img src="assets/img/products/band-sealer-card.webp" width="589" height="442" alt="" loading="lazy" decoding="async"></div>
+            <div class="product-body">
+              <p class="product-tag">포장·검사<span>공정 10</span></p>
+              <h3 class="product-name"><button type="button" data-product="band-sealer" data-field="4" data-photo data-step="10 계량·실링(소포장)">밴드실러</button></h3>
+              <p class="product-desc">포장 봉투 입구를 연속으로 밀봉합니다.</p>
+              <span class="product-more" aria-hidden="true">사진 보기</span>
+            </div>
+          </li>
+          <li class="product" data-cat="pack">
+            <div class="product-media is-photo"><img src="assets/img/products/sealer-weigher-card.webp" width="791" height="593" alt="" loading="lazy" decoding="async"></div>
+            <div class="product-body">
+              <p class="product-tag">포장·검사<span>공정 10</span></p>
+              <h3 class="product-name"><button type="button" data-product="sealer-weigher" data-field="1" data-photo data-step="10 계량·실링(소포장)">밴드실러,계량기</button></h3>
+              <p class="product-desc">계량기 아래에 밴드실러를 이어 담기와 밀봉을 한자리에서 합니다.</p>
+              <span class="product-more" aria-hidden="true">사진 보기</span>
+            </div>
+          </li>
+          <li class="product" data-cat="pack">
+            <div class="product-media is-photo"><img src="assets/img/products/metal-detector-card.webp" width="808" height="606" alt="" loading="lazy" decoding="async"></div>
+            <div class="product-body">
+              <p class="product-tag">포장·검사<span>공정 10</span></p>
+              <h3 class="product-name"><button type="button" data-product="metal-detector" data-field="4" data-photo data-step="10 계량·실링(소포장)">금속검출기</button></h3>
+              <p class="product-desc">포장된 제품 속 금속 이물을 검출합니다.</p>
+              <span class="product-more" aria-hidden="true">사진 보기</span>
+            </div>
+          </li>
+          <li class="product" data-cat="control">
+            <div class="product-media is-photo"><img src="assets/img/products/control-panel-card.webp" width="776" height="582" alt="" loading="lazy" decoding="async"></div>
+            <div class="product-body">
+              <p class="product-tag">제어</p>
+              <h3 class="product-name"><button type="button" data-product="control-panel" data-field="5" data-photo>콘트롤판넬 및 로컬</button></h3>
+              <p class="product-desc">라인 전체와 기계별 운전을 제어하는 판넬입니다.</p>
+              <span class="product-more" aria-hidden="true">사진 보기</span>
+            </div>
+          </li>
+          <li class="product" data-cat="move">
+            <div class="product-media is-photo"><img src="assets/img/products/jangyong-card.webp" width="900" height="675" alt="" loading="lazy" decoding="async"></div>
+            <div class="product-body">
+              <p class="product-tag">이송·저장·혼합</p>
+              <h3 class="product-name"><button type="button" data-product="jangyong" data-field="2" data-photo>장용 원패스</button></h3>
+              <p class="product-desc">김치용 고춧가루를 투입하면 단 한 번의 공정만으로 32메시 이상의 완제품이 만들어지며, 냉각까지 마친 상태로 배출됩니다.</p>
               <span class="product-more" aria-hidden="true">사진 보기</span>
             </div>
           </li>
@@ -533,90 +574,30 @@
               <span class="product-more" aria-hidden="true">사진 보기</span>
             </div>
           </li>
+          <li class="product" data-cat="supply">
+            <div class="product-media is-photo"><img src="assets/img/products/samsung-sorter-card.webp" width="728" height="546" alt="" loading="lazy" decoding="async"></div>
+            <div class="product-body">
+              <p class="product-tag">공급·선별</p>
+              <h3 class="product-name"><button type="button" data-product="samsung-sorter" data-field="3" data-photo>삼성형 선별기</button></h3>
+              <p class="product-desc">삼성FENG이 자체 설계한 구조의 선별기입니다.</p>
+              <span class="product-more" aria-hidden="true">사진 보기</span>
+            </div>
+          </li>
           <li class="product" data-cat="move">
-            <div class="product-media is-cut"><img src="assets/img/products/jangyong-900.webp" width="900" height="593" alt="" loading="lazy" decoding="async"></div>
+            <div class="product-media is-photo"><img src="assets/img/products/return-air-card.webp" width="244" height="183" alt="" loading="lazy" decoding="async"></div>
             <div class="product-body">
-              <p class="product-tag">이송·저장·혼합</p>
-              <h3 class="product-name"><button type="button" data-product="jangyong" data-field="2">장용 원패스</button></h3>
-              <p class="product-desc">김치용 고춧가루를 투입하면 단 한 번의 공정만으로 32메시 이상의 완제품이 만들어지며, 냉각까지 마친 상태로 배출됩니다.</p>
+              <p class="product-tag">이송·저장·혼합<span>공정 03</span></p>
+              <h3 class="product-name"><button type="button" data-product="return-air" data-field="2" data-photo data-step="03 이송">리턴AIR이송 &amp; 양분스크류</button></h3>
+              <p class="product-desc">공기로 원료를 되돌려 보내고, 스크류로 두 방향에 나눠 보냅니다.</p>
               <span class="product-more" aria-hidden="true">사진 보기</span>
             </div>
           </li>
-
-          <!-- 선별·건조·살균 -->
-          <li class="product" data-cat="finish">
-            <div class="product-media is-cut"><img src="assets/img/products/round-sifter-900.webp" width="900" height="718" alt="" loading="lazy" decoding="async"></div>
+          <li class="product" data-cat="crush">
+            <div class="product-media is-photo"><img src="assets/img/products/seed-grinder-card.webp" width="849" height="637" alt="" loading="lazy" decoding="async"></div>
             <div class="product-body">
-              <p class="product-tag">선별·건조·살균<span>공정 07</span></p>
-              <h3 class="product-name"><button type="button" data-product="round-sifter" data-field="1" data-step="07 입도 선별·가루 건조">원형정선기</button></h3>
-              <p class="product-desc">원형 체로 고춧가루를 굵기별로 고릅니다.</p>
-              <span class="product-more" aria-hidden="true">사진 보기</span>
-            </div>
-          </li>
-          <li class="product" data-cat="finish">
-            <div class="product-media is-cut"><img src="assets/img/products/dryer-900.webp" width="900" height="482" alt="" loading="lazy" decoding="async"></div>
-            <div class="product-body">
-              <p class="product-tag">선별·건조·살균<span>공정 07</span></p>
-              <h3 class="product-name"><button type="button" data-product="dryer" data-field="4" data-step="07 입도 선별·가루 건조">가루건조기</button></h3>
-              <p class="product-desc">회전 드럼에서 고춧가루의 수분을 낮춥니다.</p>
-              <span class="product-more" aria-hidden="true">사진 보기</span>
-            </div>
-          </li>
-          <li class="product" data-cat="finish">
-            <div class="product-media is-cut"><img src="assets/img/products/iron-remover-900.webp" width="627" height="900" alt="" loading="lazy" decoding="async"></div>
-            <div class="product-body">
-              <p class="product-tag">선별·건조·살균<span>공정 08</span></p>
-              <h3 class="product-name"><button type="button" data-product="iron-remover" data-field="4" data-step="08 쇳가루 제거">쇳가루제거기</button></h3>
-              <p class="product-desc">분쇄 중 섞일 수 있는 쇳가루를 걸러 냅니다.</p>
-              <span class="product-more" aria-hidden="true">사진 보기</span>
-            </div>
-          </li>
-          <li class="product" data-cat="finish">
-            <div class="product-media is-cut"><img src="assets/img/products/uv-900.webp" width="900" height="509" alt="" loading="lazy" decoding="async"></div>
-            <div class="product-body">
-              <p class="product-tag">선별·건조·살균<span>공정 09</span></p>
-              <h3 class="product-name"><button type="button" data-product="uv" data-field="4" data-step="09 UV 살균">UV살균기</button></h3>
-              <p class="product-desc">자외선으로 고춧가루를 살균합니다.</p>
-              <span class="product-more" aria-hidden="true">사진 보기</span>
-            </div>
-          </li>
-
-          <!-- 포장·검사 -->
-          <li class="product" data-cat="pack">
-            <div class="product-media is-cut"><img src="assets/img/products/weigher-900.webp" width="560" height="900" alt="" loading="lazy" decoding="async"></div>
-            <div class="product-body">
-              <p class="product-tag">포장·검사<span>공정 10</span></p>
-              <h3 class="product-name"><button type="button" data-product="weigher" data-field="4" data-step="10 계량·실링(소포장)">계량기</button></h3>
-              <p class="product-desc">정해진 무게만큼 담아 냅니다.</p>
-              <span class="product-more" aria-hidden="true">사진 보기</span>
-            </div>
-          </li>
-          <li class="product" data-cat="pack">
-            <div class="product-media is-cut"><img src="assets/img/products/band-sealer-900.webp" width="686" height="406" alt="" loading="lazy" decoding="async"></div>
-            <div class="product-body">
-              <p class="product-tag">포장·검사<span>공정 10</span></p>
-              <h3 class="product-name"><button type="button" data-product="band-sealer" data-field="6" data-step="10 계량·실링(소포장)">밴드실러</button></h3>
-              <p class="product-desc">포장 봉투 입구를 연속으로 밀봉합니다.</p>
-              <span class="product-more" aria-hidden="true">사진 보기</span>
-            </div>
-          </li>
-          <li class="product" data-cat="pack">
-            <div class="product-media is-cut"><img src="assets/img/products/metal-detector-900.webp" width="294" height="228" alt="" loading="lazy" decoding="async"></div>
-            <div class="product-body">
-              <p class="product-tag">포장·검사<span>공정 10</span></p>
-              <h3 class="product-name"><button type="button" data-product="metal-detector" data-field="4" data-step="10 계량·실링(소포장)">금속검출기</button></h3>
-              <p class="product-desc">포장된 제품 속 금속 이물을 검출합니다.</p>
-              <span class="product-more" aria-hidden="true">사진 보기</span>
-            </div>
-          </li>
-
-          <!-- 제어 -->
-          <li class="product" data-cat="control">
-            <div class="product-media is-cut"><img src="assets/img/products/control-panel-900.webp" width="900" height="675" alt="" loading="lazy" decoding="async"></div>
-            <div class="product-body">
-              <p class="product-tag">제어</p>
-              <h3 class="product-name"><button type="button" data-product="control-panel" data-field="5" data-extra="local-panel">콘트롤판넬·로컬판넬</button></h3>
-              <p class="product-desc">라인 전체와 기계별 운전을 제어하는 판넬입니다.</p>
+              <p class="product-tag">분쇄</p>
+              <h3 class="product-name"><button type="button" data-product="seed-grinder" data-field="2" data-photo>단독씨분쇄기</button></h3>
+              <p class="product-desc">고추씨만 따로 분쇄하는 기계입니다.</p>
               <span class="product-more" aria-hidden="true">사진 보기</span>
             </div>
           </li>

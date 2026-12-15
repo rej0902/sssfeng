@@ -18,8 +18,8 @@ python3 -m http.server 8000
 | `css/style.css` | 디자인. 색과 글꼴은 맨 위 `:root`에 모여 있습니다 |
 | `js/main.js` | 메뉴, 스크롤 연출, 생산 라인 가로 스크롤, 제품 필터·상세 창, 납품처 지역 필터, 사진 확대 |
 | `data/` | 영상과 로고. `hero.mp4`는 첫 화면 배경, `machine.mp4`는 선별기 가동 영상 |
-| `assets/img/products/` | 제품 사진. 흰 배경 컷은 `{key}-900.webp`·`{key}-1600.webp`, 현장 사진 한 장짜리는 `{key}-card.webp` |
-| `assets/img/field/` | 제품 상세 창의 현장 사진 `{key}-1.webp`, `{key}-2.webp` … |
+| `assets/img/products/` | 제품 카드 사진 `{key}-card.webp`(4:3). 생산 라인 섹션은 흰 배경 컷 `{key}-900.webp`를 씁니다 |
+| `assets/img/field/` | 제품 상세 창의 사진 `{key}-1.webp`, `{key}-2.webp` … |
 | `assets/img/lines/` | 설치 현장 사진 `line-NN-800.webp`·`line-NN-1600.webp` |
 | `assets/img/cert/` | 2020 기술역량 우수기업 인증서와 인증패 |
 | `assets/img/og-image.jpg`, `assets/icons/` | 링크 공유 미리보기 이미지, 파비콘 |
@@ -28,7 +28,7 @@ python3 -m http.server 8000
 
 ## 섹션 순서
 
-`#top` 첫 화면 → `#about` 회사 소개 → `#process` 생산 라인 11단계 → `#products` 제품 24종 → `#references` 납품 실적·설치 현장 → `#technology` 인증·특허 → `#history` 연혁 → `#contact` 오시는 길
+`#top` 첫 화면 → `#about` 회사 소개 → `#process` 생산 라인 11단계 → `#products` 제품 23종 → `#references` 납품 실적·설치 현장 → `#technology` 인증·특허 → `#history` 연혁 → `#contact` 오시는 길
 
 ## 제품 추가·수정
 
@@ -40,9 +40,11 @@ python3 -m http.server 8000
   - 컷 사진이 없으면 `products/key-card.webp` 한 장을 넣고, `.product-media`에 `is-photo`, 버튼에 `data-photo`를 씁니다
 - `data-field="N"`: 상세 창에 보여 줄 현장 사진 수. `field/key-1.webp` … `field/key-N.webp`
 - `data-step`: 상세 창에 표시할 공정 (예: `01 정량 공급`)
-- `data-extra="key2"`: 한 카드에 컷 사진을 더 보여 줄 때 (예: 콘트롤판넬·로컬판넬)
+- `data-extra="key2"`: 한 카드에 컷 사진을 더 보여 줄 때
 
-제품 수가 바뀌면 제목 "기계 24종"과 필터 버튼의 숫자도 함께 고칩니다.
+제품 카드의 순서·이름·사진은 「삼성FENG 기계별사진」 PPT(기계 슬라이드 23장)를 그대로 따릅니다. 카드 사진은 슬라이드의 첫 사진, 상세 창 사진은 그 슬라이드의 사진 전부입니다.
+
+제품 수가 바뀌면 제목 "기계 23종"과 필터 버튼의 숫자도 함께 고칩니다.
 
 ## 납품처 추가·수정
 
